@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "People's hearts are like wild animals. They attach their selves to those that love and train them." — *Ali ibn Abi Talib (R.A)*
+> "He who does not live in the way of his beliefs starts to believe in the way he lives." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
