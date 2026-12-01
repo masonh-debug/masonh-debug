@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "If You Have Good Thoughts They Will Shine Out Of Your Face Like Sunbeams And You Will Always Look Lovely." — *Roald Dahl*
+> "Avoid Popularity If You Would Have Peace." — *Abraham Lincoln*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
