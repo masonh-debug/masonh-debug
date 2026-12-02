@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Avoid Popularity If You Would Have Peace." — *Abraham Lincoln*
+> "Success Consists Of Going From Failure To Failure Without Loss Of Enthusiasm." — *Winston Churchill*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
