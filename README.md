@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Success Consists Of Going From Failure To Failure Without Loss Of Enthusiasm." — *Winston Churchill*
+> "When you do not know of a thing say so plainly." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
