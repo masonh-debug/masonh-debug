@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "We Make A Living By What We Get, But We Make A Life By What We Give." — *Winston Churchill*
+> "If you lose a big fight, it will worry you all of your life. It will plague you - until you get your revenge." — *Muhammad Ali*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
