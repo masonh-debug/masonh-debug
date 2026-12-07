@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "If you lose a big fight, it will worry you all of your life. It will plague you - until you get your revenge." — *Muhammad Ali*
+> "I'm a fighter. I believe in the eye-for-an-eye business. I'm no cheek turner. I got no respect for a man who won't hit back. You kill my dog, you better hide your cat." — *Muhammad Ali*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
