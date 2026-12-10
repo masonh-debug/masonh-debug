@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "There cannot be self-restraint in the absence of desire: when there is no adversary, what avails thy courage? Hark, do not castrate thyself, do not become a monk: chastity depends on the existence of lust." — *Rumi*
+> "Once the seed of faith takes root, it cannot be blown away, even by the strongest wind - Now that's a blessing." — *Rumi*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
