@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Once the seed of faith takes root, it cannot be blown away, even by the strongest wind - Now that's a blessing." — *Rumi*
+> "When you feel a peaceful joy, that's when you are near truth." — *Rumi*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
