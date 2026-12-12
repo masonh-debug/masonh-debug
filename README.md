@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "When you feel a peaceful joy, that's when you are near truth." — *Rumi*
+> "The true believer is rewarded in every thing, even in affliction." — *Abu Bakr (R.A)*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
