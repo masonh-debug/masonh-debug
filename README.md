@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "The true believer is rewarded in every thing, even in affliction." — *Abu Bakr (R.A)*
+> "Open your Eyes, for this World is only a Dream." — *Rumi*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
