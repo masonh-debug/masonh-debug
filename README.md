@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Open your Eyes, for this World is only a Dream." — *Rumi*
+> "Wars Are Caused By Undefended Wealth." — *Ernest Hemingway*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
