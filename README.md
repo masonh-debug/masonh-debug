@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Wars Are Caused By Undefended Wealth." — *Ernest Hemingway*
+> "That which you do not wish for yourself, do not impose on others." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
