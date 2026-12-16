@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "That which you do not wish for yourself, do not impose on others." — *Umar ibn Al-Khattāb (R.A)*
+> "All My Life Through, The New Sights Of Nature Made Me Rejoice Like A Child." — *Marie Curie*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
