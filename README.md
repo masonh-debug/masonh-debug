@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "To Hell With Circumstances; I Create Opportunities." — *Bruce Lee*
+> "Building capacity dissolves differences. It irons out inequalities." — *Abdul Kalam*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
