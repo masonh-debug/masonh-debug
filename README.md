@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Building capacity dissolves differences. It irons out inequalities." — *Abdul Kalam*
+> "Our Prime Purpose In This Life Is To Help Others. And If You Can'T Help Them, At Least Don'T Hurt Them." — *Dalai Lama*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
