@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Our Prime Purpose In This Life Is To Help Others. And If You Can'T Help Them, At Least Don'T Hurt Them." — *Dalai Lama*
+> "In Order To Exist Just Once In The World, It Is Necessary Never Again To Exist." — *Albert Camus*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
