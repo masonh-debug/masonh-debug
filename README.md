@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "In Order To Exist Just Once In The World, It Is Necessary Never Again To Exist." — *Albert Camus*
+> "That's okay, I'm still the Greatest." — *Muhammad Ali*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
