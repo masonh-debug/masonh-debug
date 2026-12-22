@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "That's okay, I'm still the Greatest." — *Muhammad Ali*
+> "Money Demands That You Sell, Not Your Weakness To Men'S Stupidity, But Your Talent To Their Reason." — *Ayn Rand*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
