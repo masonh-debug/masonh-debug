@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Money Demands That You Sell, Not Your Weakness To Men'S Stupidity, But Your Talent To Their Reason." — *Ayn Rand*
+> "I Say That The Most Liberating Thing About Beauty Is Realizing That You Are The Beholder." — *Salma Hayek*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
