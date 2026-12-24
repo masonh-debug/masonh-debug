@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "I Say That The Most Liberating Thing About Beauty Is Realizing That You Are The Beholder." — *Salma Hayek*
+> "Our Prime Purpose In This Life Is To Help Others. And If You Can'T Help Them, At Least Don'T Hurt Them." — *Dalai Lama*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
