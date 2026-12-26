@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "To Hell With Circumstances; I Create Opportunities." — *Bruce Lee*
+> "In your light I learn how to love." — *Rumi*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
