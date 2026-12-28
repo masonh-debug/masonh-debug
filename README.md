@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Hide the good you do, and make known the good done to you." — *Ali ibn Abi Talib (R.A)*
+> "Spirituality is recognizing the divine light that is within us all. It doesn't belong to any particular religion; it belongs to everyone." — *Muhammad Ali*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
