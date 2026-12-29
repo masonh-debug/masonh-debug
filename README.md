@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Spirituality is recognizing the divine light that is within us all. It doesn't belong to any particular religion; it belongs to everyone." — *Muhammad Ali*
+> "Convergence of our views on global trade issues under the WTO and our common resolve to combat terrorism provide a valuable base for mutual understanding." — *Abdul Kalam*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
