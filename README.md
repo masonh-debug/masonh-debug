@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Convergence of our views on global trade issues under the WTO and our common resolve to combat terrorism provide a valuable base for mutual understanding." — *Abdul Kalam*
+> "The less of the World, the freer you live." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
