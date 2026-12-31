@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "The less of the World, the freer you live." — *Umar ibn Al-Khattāb (R.A)*
+> "Be like a tree and let the dead leaves drop." — *Rumi*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
