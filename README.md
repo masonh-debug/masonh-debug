@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "Be like a tree and let the dead leaves drop." — *Rumi*
+> "When a man says I cannot, he has made a suggestion to himself. He has weakened his power of accomplishing that which otherwise would have been accomplished." — *Muhammad Ali*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
