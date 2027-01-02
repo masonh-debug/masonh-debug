@@ -8,7 +8,7 @@
 ```bash
 echo "building, breaking, and securing network & systems."
 <!-- QUOTE_START -->
-> "When a man says I cannot, he has made a suggestion to himself. He has weakened his power of accomplishing that which otherwise would have been accomplished." — *Muhammad Ali*
+> "If A Free Society Cannot Help The Many Who Are Poor, It Cannot Save The Few Who Are Rich." — *John F. Kennedy*
 <!-- QUOTE_END -->
 
 Get-NetConnectionProfile
